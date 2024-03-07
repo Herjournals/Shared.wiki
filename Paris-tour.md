@@ -12,6 +12,11 @@
 - **Early Afternoon at Fondation Louis Vuitton**; 2-3 hours for modern art and architecture.
 - **Late Afternoon in Les Invalides**; if time permits, explore Army Museum and Napoleon's Tomb.
 - **Evening in Saint-Germain-des-Prés**; explore historic literary and artistic life.
+Evening at Fondation Louis Vuitton:
+Attend "DANCE - LATE HOURS 'MARK ROTHKO'": Choosed the 6:30 PM show
+[flv-tickets-order-171375497-214.pdf](https://github.com/Herjournals/Shared/files/14530466/flv-tickets-order-171375497-214.pdf)
+
+
 
 ### Sunday
 - **Morning to Early Afternoon at Marché aux Puces de Saint-Ouen**; explore the flea market.
