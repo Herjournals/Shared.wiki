@@ -7,6 +7,8 @@ Here's your revised plan with specific times for each visit, ensuring you can ma
 **1. Jet d'Eau and English Garden (Jardin Anglais)**
 - **Time**: 07:30 - 08:30
 - **Location**: Quai Gustave-Ador
+[ticket-The-Humanitarian-Adventure-temporary-exhibition-included-Lanphuong-Ngo.pdf](https://github.com/Herjournals/Shared/files/14530487/ticket-The-Humanitarian-Adventure-temporary-exhibition-included-Lanphuong-Ngo.pdf)
+
 - **Activity**: Begin your day at the Jet d'Eau, Geneva's landmark fountain, and take a leisurely walk through the English Garden.
 - **Transportation**: Bus from "Grand-Pré" to "Rive," then walk to the lakefront.
 
