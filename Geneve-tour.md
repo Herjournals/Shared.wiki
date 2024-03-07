@@ -4,7 +4,7 @@ Here's your revised plan with specific times for each visit, ensuring you can ma
    - **Start**: 09:00 AM
    - **Duration**: 30-45 minutes
    - **Transport**: Walk to "Servette," then tram 15 to "Nations."
-   - [UNOG on Google Maps](https://goo.gl/maps/JPbFq7EDPvT2)
+   - [UNOG on Google Maps](https://maps.app.goo.gl/CM9EZYCy6nzAQ4aPA)
 
 2. **Late Morning: International Red Cross and Red Crescent Museum**
    - **Start**: 10:00 AM
